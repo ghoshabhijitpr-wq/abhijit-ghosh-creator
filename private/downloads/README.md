@@ -1,0 +1,1 @@
+Put paid files here (PDF, ZIP, XLSX). They are never public: buyers reach them through a signed link that expires. Files in this folder are ignored by git, so use a private repository and remove the ignore rule if your host deploys from git, or set `delivery: { url }` on the product instead.
